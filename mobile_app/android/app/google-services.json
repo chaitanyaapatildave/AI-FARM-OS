@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "912191373867",
+    "project_id": "ai-farm-os",
+    "storage_bucket": "ai-farm-os.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:912191373867:android:6002a0fb7c6e3ba702e06e",
+        "android_client_info": {
+          "package_name": "com.aifarmos"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoTkj80UfkL_pPSFitF9IUqppUkigmLlw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:912191373867:android:cbe1f0fb24e5ab4502e06e",
+        "android_client_info": {
+          "package_name": "com.example.mobile_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCoTkj80UfkL_pPSFitF9IUqppUkigmLlw"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
